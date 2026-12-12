@@ -27,11 +27,15 @@ Le visiteur choisit un étage puis un appartement : surface, terrasse, gamme, st
 
 **Favoris et comparaison.** Le visiteur ajoute des appartements en favoris (cœur sur la fiche) : un bouton « Comparer » apparaît en bas de l'écran et ouvre un tableau côte à côte. « Visiter ces appartements » remplit le formulaire avec leurs numéros (`N° 12, 25` dans le Sheet). Les favoris restent dans son navigateur.
 
-**Lien direct vers un appartement.** `…/index.html?apt=21` ouvre la maquette sur l'appartement 21. Le bouton « Partager » de la fiche envoie ce lien (WhatsApp, Messages…) : pratique pour les conseillers, ou pour une publicité sur un appartement précis.
+**Lien direct vers un appartement.** `https://reserver.lequai57-altarys.com/?apt=21` ouvre la maquette sur l'appartement 21. Le bouton « Partager » de la fiche envoie ce lien (WhatsApp, Messages…) : pratique pour les conseillers, ou pour une publicité sur un appartement précis.
 
 **Brochure contre un numéro.** « Télécharger la brochure » ouvre d'abord une petite fenêtre (nom + téléphone) : le contact arrive dans le Sheet avec le type `Brochure`, puis le PDF s'ouvre. Si le visiteur a déjà laissé son numéro, la brochure s'ouvre directement.
 
 Elle se charge seulement quand le visiteur arrive près de la section (environ 0,9 Mo). Si le site principal change ses fichiers de maquette, cette section suit automatiquement.
+
+## Adresse publique
+
+Le site sera en ligne sur **https://reserver.lequai57-altarys.com** (Vercel, branche `main` du dépôt GitHub `MohamedKARKACHI/vw`). Les liens « Partager » utilisent toujours cette adresse, même quand la page est ouverte en local.
 
 ## L'ouvrir sur votre ordinateur
 

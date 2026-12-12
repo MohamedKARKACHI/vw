@@ -4,6 +4,7 @@ var CONFIG = {
   SHEET_URL: 'https://script.google.com/macros/s/AKfycbzEpK-ZhSN2oEhNIOzOXQkktWroW7wun9wOjbRTk-eMg7q-_ugiJSVdWAP0GjzFhA5j/exec',                // URL de l'application web Google Apps Script (voir LISEZ-MOI.md). Vide = rien n'est enregistré.
   WHATSAPP: '33767910062',      // numéro WhatsApp, sans + ni espaces
   API: 'https://le-quai-57-2233b99eb69d.herokuapp.com', // back-end du site : disponibilités en direct
+  SITE_URL: 'https://reserver.lequai57-altarys.com',   // adresse publique du site : sert aux liens « Partager »
   SHOW_PRICES: true,            // false = ne pas afficher les prix
   EUR_RATE: 10.8,               // dirhams pour 1 € (approximatif) : sert à afficher « ≈ … € » ; 0 = ne pas afficher
   DEPOSIT: 1,                   // 1 = la fiche dit qu’un apport est possible (sans montant) ; 0 = ne rien afficher
@@ -363,7 +364,7 @@ var M3 = (function(){
   $('#m3dFav').addEventListener('click',function(){ if(sel===null) return; var i=FAV.indexOf(sel);
     if(i>=0) FAV.splice(i,1); else { FAV.push(sel); if(FAV.length>6) FAV.shift(); track('favori','n'+sel); }
     saveFav(); favUI(); });
-  function aptUrl(n){ return location.origin+location.pathname+'?apt='+n+'&utm_source=partage&utm_medium=lien'; }
+  function aptUrl(n){ var base=/^https?:\/\/(localhost|127\.|192\.168\.|10\.)/.test(location.href)&&CONFIG.SITE_URL ? CONFIG.SITE_URL+'/' : location.origin+location.pathname; return base+'?apt='+n+'&utm_source=partage&utm_medium=lien'; }
   $('#m3dShare').addEventListener('click',function(){ var l=BYN[sel]; if(!l) return; var T=tx();
     var txt=(lang==='en'?'Le Quai 57, Marrakech: ':'Le Quai 57, Marrakech : ')+typoEN(l.typologie)+', '+T.fl(l.etage)+', '+num((Number(l.interieur)||0)+(Number(l.terrasse)||0))+T.m2, url=aptUrl(l.n);
     track('partage','n'+l.n);
