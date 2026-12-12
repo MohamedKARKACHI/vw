@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le Quai 57 · Appartements à Marrakech avec piscine sur le toit</title>
+<meta name="description" content="57 appartements d’une à trois chambres à Marrakech, à 5 minutes de Guéliz. Rooftop avec piscine, jacuzzi et salle de sport. Livraison au 1er trimestre 2029. Réservez votre visite.">
+<meta name="theme-color" content="#2B2420">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Le Quai 57 · Appartements à Marrakech avec piscine sur le toit">
+<meta property="og:description" content="57 appartements d’une à trois chambres, rooftop avec piscine, jacuzzi et salle de sport. Livraison au 1er trimestre 2029.">
+<meta property="og:image" content="img/rooftop.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/rooftop.webp" fetchpriority="high">
+<style>
+:root{
+  --paper:#F6F0E6; --stone:#EDE3D2; --stone-2:#E4D6C0; --line:#D9C9B1;
+  --marble:#2B2420; --marble-2:#3A312C; --marble-3:#4A3F39; --mline:rgba(237,227,210,.16);
+  --wood:#7A4A2C; --gold:#C3A571; --gold-2:#D9BE8D; --brown:#633525;
+  --ink:#251E1B; --body:#53453C; --muted:#75655A; --on-dark:#F2E8DA; --on-dark-2:#CDBFAE;
+  --ok:#1E7A44; --err:#B3332B;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Montserrat','Segoe UI',Arial,sans-serif;
+  --wrap:1180px; --pad:22px; --hero-h:min(80svh,660px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ink);margin:0;line-height:1.08;letter-spacing:-.005em}
+h2{font-size:clamp(2.1rem,6.2vw,3.3rem)}
+h3{font-size:1.55rem}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:52px;padding:0 26px;border-radius:999px;border:1px solid transparent;font:600 .95rem/1 var(--sans);letter-spacing:.01em;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .1s}
+.btn:active{transform:translateY(1px)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold-2)}
+.btn-dark{background:var(--marble);color:var(--on-dark)}
+.btn-dark:hover{background:var(--marble-3)}
+.btn-ghost{border-color:rgba(242,232,218,.55);color:var(--on-dark);background:rgba(43,36,32,.28);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(43,36,32,.5)}
+.btn-line{border-color:var(--marble);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--marble);color:var(--on-dark)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-block{width:100%}
+
+/* header */
+.top{position:absolute;inset:0 0 auto 0;z-index:5;padding-top:env(safe-area-inset-top)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.top .logo img{height:38px;width:auto}
+.top-r{display:flex;align-items:center;gap:14px}
+.lang{display:inline-flex;border:1px solid rgba(242,232,218,.4);border-radius:999px;padding:3px;background:rgba(43,36,32,.3);backdrop-filter:blur(6px)}
+.lang button{border:0;background:none;color:var(--on-dark);font:600 .74rem/1 var(--sans);letter-spacing:.08em;padding:8px 11px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--gold);color:var(--ink)}
+.top-tel{display:none;color:var(--on-dark);text-decoration:none;font-weight:500;font-size:.92rem}
+
+/* hero */
+.hero{position:relative;background:var(--paper)}
+.hero-media{position:absolute;inset:0 0 auto 0;height:var(--hero-h);overflow:hidden;background:var(--marble)}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:38% 30%;transform:scale(1.08);animation:settle 2.6s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes settle{to{transform:scale(1)}}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(37,30,27,.6) 0%,rgba(37,30,27,.08) 18%,rgba(37,30,27,.5) 40%,rgba(37,30,27,.88) 62%,rgba(37,30,27,.97) 100%)}
+.hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 40%;opacity:0;transition:opacity 1.2s ease}
+.hero-vid.on{opacity:1}
+.perks{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.perks li{font-size:.82rem;font-weight:600;color:#fff;padding:8px 14px;border:1px solid rgba(214,188,140,.7);border-radius:999px;background:rgba(37,30,27,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.perks li:first-child{background:var(--gold);border-color:var(--gold);color:var(--marble)}
+.hero-grid{position:relative;z-index:2}
+.hero-copy{min-height:var(--hero-h);display:flex;flex-direction:column;justify-content:flex-end;padding:96px 0 30px;color:var(--on-dark)}
+.hero-meta{font-size:.7rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-2);margin-bottom:14px;text-shadow:0 1px 10px rgba(20,14,10,.8)}
+.hero h1{color:#fff;font-size:clamp(2.55rem,10.4vw,4.4rem);font-weight:500;max-width:15ch;text-wrap:balance;text-shadow:0 2px 26px rgba(20,14,10,.6)}
+.hero-sub{margin-top:16px;font-size:1.02rem;line-height:1.6;color:var(--on-dark);max-width:38ch;text-shadow:0 1px 14px rgba(20,14,10,.7)}
+.live{margin-top:18px;display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font-size:.9rem;font-weight:500;color:#fff;background:rgba(43,36,32,.55);border:1px solid var(--mline);border-radius:999px;padding:9px 16px;backdrop-filter:blur(6px)}
+.live[hidden]{display:none}
+.dot{width:8px;height:8px;border-radius:50%;background:#49C27C;box-shadow:0 0 0 4px rgba(73,194,124,.25);flex:none}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero-cta .btn{flex:1 1 auto}
+
+/* booking card */
+.book{position:relative;background:#FFFDF9;border:1px solid var(--line);border-radius:20px;padding:26px 22px 22px;margin:18px 0 0;box-shadow:0 24px 60px -30px rgba(43,36,32,.45);scroll-margin-top:16px}
+.book h2{font-size:2rem}
+.book-sub{margin-top:8px;font-size:.93rem;color:var(--muted)}
+.steps{display:flex;gap:6px;margin:18px 0 20px}
+.steps i{height:3px;flex:1;border-radius:2px;background:var(--stone-2)}
+.steps i.on{background:var(--wood)}
+.field{margin-bottom:14px}
+.field label,.legend{display:block;font-size:.82rem;font-weight:600;color:var(--ink);margin-bottom:7px}
+.input,.select{width:100%;height:52px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:500 1rem var(--sans);padding:0 14px;appearance:none}
+.input::placeholder{color:#A99A8C;font-weight:400}
+.input:focus,.select:focus{outline:none;border-color:var(--wood);box-shadow:0 0 0 3px rgba(122,74,44,.15)}
+.tel{display:grid;grid-template-columns:112px 1fr;gap:8px}
+.select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2353453C' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:16px;padding-right:30px}
+.err{display:none;margin-top:6px;font-size:.82rem;color:var(--err);font-weight:500}
+.field.bad .err{display:block}
+.field.bad .input{border-color:var(--err)}
+fieldset{border:0;margin:0 0 16px;padding:0;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;margin:0;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:42px;padding:0 15px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:.88rem;font-weight:500;color:var(--body);transition:all .15s}
+.chips input:checked+span{background:var(--marble);border-color:var(--marble);color:var(--on-dark)}
+.chips input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.note{margin-top:12px;font-size:.78rem;line-height:1.5;color:var(--muted)}
+.note button,.linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--wood);text-decoration:underline;cursor:pointer}
+.skip{display:block;margin:12px auto 0;font-size:.86rem}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.done{text-align:center;padding:8px 0 4px}
+.done svg.tick{width:54px;height:54px;color:var(--ok);margin:0 auto 12px}
+.done h2{font-size:1.9rem}
+.done p{margin:10px auto 18px;max-width:32ch;font-size:.95rem}
+.wa{background:#1FA855;color:#fff}
+.wa:hover{background:#17934A}
+[hidden]{display:none!important}
+
+/* facts */
+.facts{border-bottom:1px solid var(--line)}
+.facts dl{display:grid;grid-template-columns:1fr 1fr;margin:0;padding:26px 0 8px}
+.facts dl div{padding:0 0 18px}
+.facts dt{font-family:var(--serif);font-size:2rem;line-height:1;color:var(--ink);font-variant-numeric:lining-nums}
+.facts dd{margin:6px 0 0;font-size:.84rem;color:var(--muted)}
+
+/* sections */
+.sec{padding:68px 0}
+.sec--dark{background:var(--marble);color:var(--on-dark-2)}
+.sec--dark h2,.sec--dark h3{color:var(--on-dark)}
+.sec--stone{background:var(--stone)}
+.lede{margin-top:14px;font-size:1.05rem;max-width:56ch}
+.kicker{font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--wood);margin-bottom:12px}
+.sec--dark .kicker{color:var(--gold)}
+
+/* rooftop explorer */
+.roof{margin-top:28px;display:grid;gap:18px}
+.roof-frame{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#1d1815;touch-action:pan-y}
+.roof-canvas{position:absolute;left:0;top:0;transform-origin:0 0;transition:transform 1.1s cubic-bezier(.22,.7,.2,1);will-change:transform}
+.roof-canvas img{width:100%;height:100%;display:block}
+.pin{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:1.5px solid #fff;background:rgba(43,36,32,.55);color:#fff;font:600 .8rem/1 var(--sans);cursor:pointer;transform:scale(var(--inv,1));transition:transform 1.1s cubic-bezier(.22,.7,.2,1),background .2s;backdrop-filter:blur(3px);padding:0}
+.pin::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:1px solid rgba(255,255,255,.5)}
+.pin[aria-pressed="true"]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.roof-reset{position:absolute;right:12px;top:12px;z-index:2;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:rgba(43,36,32,.6);color:#fff;font:500 .8rem var(--sans);cursor:pointer;backdrop-filter:blur(6px)}
+.roof-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:46px 18px 16px;background:linear-gradient(180deg,rgba(29,24,21,0),rgba(29,24,21,.88));color:#fff;pointer-events:none}
+.roof-cap b{display:block;font-family:var(--serif);font-weight:500;font-size:1.5rem;line-height:1.1}
+.roof-cap span{display:block;margin-top:4px;font-size:.88rem;color:var(--on-dark-2)}
+.roof-list{list-style:none;margin:0;padding:0 0 4px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad)}
+.roof-list::-webkit-scrollbar{display:none}
+.roof-list button{white-space:nowrap;scroll-snap-align:start;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 8px;border-radius:999px;border:1px solid var(--mline);background:transparent;color:var(--on-dark);font:500 .9rem var(--sans);cursor:pointer}
+.roof-list button i{font-style:normal;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--marble-3);font-size:.78rem;font-weight:600}
+.roof-list button[aria-pressed="true"]{background:var(--on-dark);color:var(--ink);border-color:var(--on-dark)}
+.roof-list button[aria-pressed="true"] i{background:var(--gold);color:var(--ink)}
+.fine{margin-top:14px;font-size:.78rem;color:var(--muted)}
+.sec--dark .fine{color:#A89888}
+
+/* typologies */
+.typos{margin-top:26px;border-top:1px solid var(--line)}
+.typo{display:grid;grid-template-columns:1fr;gap:10px;padding:24px 0;border-bottom:1px solid var(--line)}
+.typo h3{font-size:2rem}
+.typo-meta{font-size:.95rem}
+.typo-live{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;font-size:.92rem}
+.typo-live .av{color:var(--ok);font-weight:600}
+.typo-live .pr{color:var(--ink);font-weight:600}
+.typo-live .pr b{font-family:var(--serif);font-size:1.5rem;font-weight:600;font-variant-numeric:lining-nums}
+.typo .btn{justify-self:start;min-height:46px;padding:0 20px;font-size:.88rem}
+.after{margin-top:22px;font-size:.95rem}
+.after a{color:var(--wood);font-weight:600}
+
+/* residence */
+.res{display:grid;gap:26px}
+.res-figs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.res-figs figure{margin:0}
+.res-figs figure:first-child{grid-column:1/-1}
+.res-figs img{width:100%;border-radius:14px;object-fit:cover;background:var(--stone-2)}
+.res-figs figure:first-child img{aspect-ratio:4/5}
+.res-figs figure:not(:first-child) img{aspect-ratio:4/3}
+figcaption{margin-top:8px;font-size:.8rem;color:var(--muted)}
+.res p+p{margin-top:14px}
+
+/* gallery */
+.rail{margin-top:26px;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad)}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{margin:0;flex:0 0 82%;scroll-snap-align:center}
+.rail button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden}
+.rail img{width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--stone-2)}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(96vw,1400px);max-height:94vh}
+dialog.lb::backdrop{background:rgba(29,24,21,.92)}
+dialog.lb img{max-width:100%;max-height:82vh;margin:0 auto;border-radius:10px}
+dialog.lb p{color:var(--on-dark);text-align:center;font-size:.9rem;margin-top:12px;padding:0 12px}
+dialog.lb form{position:fixed;top:14px;right:14px}
+dialog.lb form button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(43,36,32,.6);color:#fff;font-size:1.3rem;cursor:pointer}
+
+/* location */
+.loc{display:grid;gap:26px}
+.times{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--mline)}
+.times li{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--mline);color:var(--on-dark)}
+.times b{font-family:var(--serif);font-weight:500;font-size:1.7rem;color:var(--gold-2);white-space:nowrap;font-variant-numeric:lining-nums}
+.map{border-radius:16px;overflow:hidden;background:var(--marble-2);aspect-ratio:4/3;position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.25) contrast(1.02)}
+.loc .btn{margin-top:22px}
+
+/* offers + film */
+.offers{display:grid;gap:28px}
+.offers .btn{margin-top:22px}
+.off-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.off-list li{display:grid;grid-template-columns:8.5rem 1fr;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.off-list b{font-family:var(--serif);font-weight:500;font-size:1.7rem;line-height:1.1;color:var(--wood);font-variant-numeric:lining-nums}
+.off-list span{color:var(--ink);font-size:.97rem}
+.film{display:grid;gap:24px}
+.film video{width:100%;max-width:380px;aspect-ratio:9/16;height:auto;border-radius:18px;background:var(--marble);box-shadow:0 24px 60px -30px rgba(43,36,32,.6)}
+
+/* maquette 3D */
+.m3d-acts{display:flex;gap:8px;margin:4px 0 4px}
+.m3d-act{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 .85rem var(--sans);color:var(--marble);background:transparent;border:1px solid var(--line);border-radius:999px;padding:11px 12px;cursor:pointer}
+.m3d-act svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.m3d-act[aria-pressed="true"]{color:#a3362b;border-color:#e3b3ab;background:#fbeeec}
+.m3d-act[aria-pressed="true"] svg{fill:#c4493c;stroke:#c4493c}
+.m3d-rail li{position:relative}
+.m3d-rail .rf{position:absolute;right:10px;top:10px;width:16px;height:16px;fill:#c4493c}
+.fav-pill{position:fixed;left:14px;bottom:84px;z-index:40;display:inline-flex;align-items:center;gap:8px;font:600 .88rem var(--sans);color:#fff;background:var(--marble);border:1px solid rgba(214,188,140,.6);border-radius:999px;padding:12px 16px;box-shadow:0 12px 30px -10px rgba(0,0,0,.5);cursor:pointer}
+.fav-pill svg{width:18px;height:18px;fill:#e06a5c}
+@media (min-width:900px){.fav-pill{bottom:24px;left:24px}}
+dialog.cmp{max-width:min(96vw,920px)}
+.cmp-wrap{overflow-x:auto;margin:6px -4px 0}
+.cmp-t{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:lining-nums}
+.cmp-t th,.cmp-t td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;white-space:nowrap}
+.cmp-t thead th{font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--marble)}
+.cmp-t tbody th{font-weight:500;color:var(--muted,#6b5e55)}
+.cmp-t td b{color:var(--wood)}
+.cmp-t .rm{font:600 .78rem var(--sans);color:var(--muted,#6b5e55);background:none;border:0;text-decoration:underline;cursor:pointer;padding:0}
+.cmp-note{font-size:.8rem;color:var(--muted,#6b5e55);margin-top:12px}
+.cmp-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+dialog.bro{max-width:min(92vw,460px)}
+dialog.bro .btn{width:100%;justify-content:center;margin-top:6px}
+.bro-priv{font-size:.78rem;color:var(--muted,#6b5e55);margin-top:10px}
+dialog.modal .x{position:absolute;top:10px;right:10px}
+dialog.modal .x button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1.2rem;cursor:pointer}
+dialog.modal{position:fixed}
+.m3d-find{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:24px}
+.m3d-chips{display:inline-flex;flex-wrap:wrap;gap:6px}
+.m3d-chips button,.m3d-toggle{font:600 .82rem/1 var(--sans);color:#efe6d6;background:transparent;border:1px solid rgba(214,188,140,.45);border-radius:999px;padding:10px 14px;cursor:pointer}
+.m3d-chips button[aria-pressed="true"],.m3d-toggle[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--marble)}
+.m3d-budget{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;color:#d9cdb8}
+.m3d-budget select{font:600 .82rem var(--sans);color:var(--marble);background:#efe6d6;border:0;border-radius:999px;padding:9px 12px}
+.m3d-match{margin:0;font-size:.88rem;color:#efe6d6;flex-basis:100%}
+.m3d-match b{color:var(--gold);font-variant-numeric:lining-nums}
+.m3d-eur{margin-top:-6px!important;font-size:.9rem;color:var(--muted);font-variant-numeric:lining-nums}
+.m3d-apport{font-size:.92rem;background:#efe4cf;border-radius:10px;padding:10px 12px;font-variant-numeric:lining-nums}
+.m3d-apport b{color:var(--wood)}
+.m3d-proof{margin-top:14px!important;font-size:.88rem;font-weight:600;color:var(--wood)}
+.m3d-rail{margin:18px 0 10px}
+@media (max-width:899px){.m3d-view .m3d-tools{bottom:58px}.m3d-view .m3d-legend{right:10px;justify-content:center}}
+.m3d-rail ul{list-style:none;margin:0;padding:0 0 6px;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity}
+.m3d-rail li{flex:0 0 auto;scroll-snap-align:start}
+.m3d-rail li button{display:grid;gap:4px;text-align:left;min-width:190px;font:inherit;color:var(--ink);background:var(--paper);border:2px solid transparent;border-radius:14px;padding:12px 14px;cursor:pointer;font-variant-numeric:lining-nums}
+.m3d-rail li button[aria-current="true"]{border-color:var(--gold)}
+.m3d-rail .rn{font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--wood)}
+.m3d-rail .rt{font-family:var(--serif);font-size:1.2rem;font-weight:500;color:var(--marble)}
+.m3d-rail .rs{font-size:.82rem;color:var(--muted)}
+.m3d-rail .rp{font-weight:600;font-size:.9rem}
+.m3d-more{margin-top:10px;font:600 .82rem var(--sans);color:var(--gold);background:none;border:0;cursor:pointer;padding:6px 0}
+
+.m3d-head{max-width:46rem}
+.m3d{display:grid;gap:18px;margin-top:28px}
+.m3d-view{position:relative;height:min(78svh,640px);min-height:460px;border-radius:20px;overflow:hidden;background:#e9e1d3}
+.m3d-view canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}
+.m3d-view canvas:focus-visible{box-shadow:inset 0 0 0 3px var(--gold)}
+.m3d-load{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;background:#e9e1d3;color:var(--marble);text-align:center;padding:24px;transition:opacity .5s}
+.m3d-load.done{opacity:0;pointer-events:none}
+.m3d-load .spin{width:34px;height:34px;border-radius:50%;border:3px solid rgba(43,36,32,.15);border-top-color:var(--wood);animation:spin 1s linear infinite}
+.m3d-load.idle .spin{display:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.m3d-top{position:absolute;left:10px;right:10px;top:10px;display:flex;flex-wrap:wrap;gap:8px;pointer-events:none}
+.m3d .seg{display:inline-flex;background:rgba(43,36,32,.82);border-radius:999px;padding:3px;pointer-events:auto;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.m3d .seg button{font:600 .74rem/1 var(--sans);color:#efe6d6;background:none;border:0;border-radius:999px;padding:9px 12px;cursor:pointer}
+.m3d .seg button[aria-pressed="true"]{background:var(--gold);color:var(--marble)}
+.m3d-floors{position:absolute;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:6px}
+.m3d-floors button,.m3d-tools button{width:42px;height:42px;border-radius:50%;border:0;background:rgba(43,36,32,.82);color:#efe6d6;font:600 .9rem/1 var(--sans);cursor:pointer;display:grid;place-items:center;font-variant-numeric:lining-nums}
+.m3d-floors button[aria-pressed="true"]{background:var(--gold);color:var(--marble)}
+.m3d-tools{position:absolute;right:10px;bottom:10px;display:flex;gap:6px}
+.m3d-tools svg{width:20px;height:20px}
+.m3d-legend{position:absolute;left:10px;bottom:10px;display:flex;gap:12px;flex-wrap:wrap;margin:0;font-size:.74rem;font-weight:600;color:var(--marble);background:rgba(246,240,230,.9);border-radius:999px;padding:8px 14px}
+.m3d-legend>span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.st-disponible{background:#4f9a5c}.st-reserve{background:#d39a3a}.st-vendu{background:#b4483c}
+.m3d-tip{position:fixed;z-index:30;margin:0;pointer-events:none;font-size:.8rem;color:#fff;background:rgba(43,36,32,.92);padding:7px 11px;border-radius:8px;transform:translate(14px,-50%)}
+.m3d-card{background:var(--paper);color:var(--ink);border-radius:20px;padding:24px}
+.m3d-card h3{font-family:var(--serif);font-weight:500;font-size:1.7rem;line-height:1.15;margin:0 0 8px;color:var(--marble)}
+.m3d-card p{margin:0 0 10px}
+.m3d-counts{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.m3d-counts li{display:flex;align-items:center;gap:10px;font-size:.95rem}
+.m3d-counts b{font-variant-numeric:lining-nums}
+.m3d-snap{margin-top:14px!important;font-size:.82rem;color:var(--muted)}
+.m3d-no{font-size:.78rem;font-weight:600;letter-spacing:.08em;color:var(--wood);text-transform:uppercase}
+.m3d-status{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.m3d-dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:14px 0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-variant-numeric:lining-nums}
+.m3d-dl dt{color:var(--muted,#6b5e55)}.m3d-dl dd{margin:0;font-weight:600}
+.m3d-price{font-family:var(--serif);font-size:1.5rem;color:var(--wood);font-variant-numeric:lining-nums}
+.m3d-card .btn{width:100%;margin-top:8px;justify-content:center;text-align:center}
+.m3d-card .btn-ghost{color:var(--marble);background:transparent;border:1px solid var(--line);box-shadow:none}
+.m3d-card .btn-ghost:hover{border-color:var(--wood)}
+.m3d-card .btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
+
+/* abroad + brochure */
+.duo{display:grid;gap:18px}
+.card{border:1px solid var(--line);border-radius:18px;padding:26px 22px;background:#FFFDF9}
+.card h3{font-size:1.9rem}
+.card p{margin:10px 0 18px}
+.card p.fine{margin:10px 0 0}
+.bro{display:grid;gap:18px;align-content:start}
+.bro img{width:100%;border-radius:12px;aspect-ratio:16/9;object-fit:cover;background:var(--stone-2);box-shadow:0 18px 40px -24px rgba(43,36,32,.6)}
+
+/* faq */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;font-weight:600;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 1.6rem/1 var(--serif);color:var(--wood);flex:none;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 20px;max-width:62ch}
+
+/* closing + footer */
+.close{text-align:center}
+.close h2{margin:0 auto}
+.close .hero-cta{justify-content:center;margin-top:26px}
+.close .hero-cta .btn{flex:0 1 auto}
+footer{background:#1F1A17;color:#A89888;padding:40px 0 calc(110px + env(safe-area-inset-bottom));font-size:.82rem;line-height:1.6}
+footer .f-logos{display:flex;align-items:center;gap:22px;margin-bottom:18px}
+footer .f-logos img:first-child{height:34px;width:auto}
+footer .f-logos img:last-child{height:46px;width:auto}
+footer p+p{margin-top:8px}
+footer .linkbtn{color:var(--gold-2)}
+
+/* sticky bar (mobile) */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(246,240,230,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s}
+.bar.show{transform:none}
+.bar .btn{min-height:50px}
+.bar .btn-dark{flex:1}
+.bar .wa{width:50px;padding:0;flex:none}
+
+/* consent */
+.consent{position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:30;background:var(--marble);color:var(--on-dark-2);border-radius:16px;padding:16px 18px;font-size:.85rem;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);max-width:520px}
+.consent div{display:flex;gap:10px;margin-top:12px}
+.consent .btn{min-height:42px;padding:0 18px;font-size:.85rem}
+
+dialog.modal{border:0;border-radius:18px;padding:26px 22px;max-width:min(92vw,560px);color:var(--body);background:#FFFDF9}
+dialog.modal::backdrop{background:rgba(29,24,21,.7)}
+dialog.modal h3{margin-bottom:12px}
+dialog.modal p+p{margin-top:10px}
+dialog.modal form{margin-top:18px}
+
+@media (min-width:700px){
+  :root{--pad:34px}
+  .facts dl{grid-template-columns:repeat(4,1fr)}
+  .typo{grid-template-columns:1.1fr 1.3fr auto;align-items:center;gap:24px}
+  .typo .btn{justify-self:end}
+  .rail figure{flex-basis:46%}
+  .duo{grid-template-columns:1fr 1fr}
+  .roof-frame{aspect-ratio:16/10}
+  .sec{padding:92px 0}
+}
+@media (min-width:1000px){
+  :root{--hero-h:100%}
+  .top .wrap{height:84px}
+  .top .logo img{height:46px}
+  .hero-meta{font-size:.78rem;letter-spacing:.16em}
+  .hero h1{max-width:17ch}
+  .top-tel{display:inline}
+  .hero{min-height:max(100svh,760px);display:flex}
+  .hero-media{height:100%}
+  .hero-media img{object-position:30% 50%}
+  .hero-media::after{background:linear-gradient(90deg,rgba(37,30,27,.88) 0%,rgba(37,30,27,.62) 34%,rgba(37,30,27,.16) 64%,rgba(37,30,27,.38) 100%),linear-gradient(180deg,rgba(37,30,27,.5) 0%,rgba(37,30,27,0) 22%,rgba(37,30,27,0) 70%,rgba(37,30,27,.55) 100%)}
+  .hero-grid{width:100%;display:grid;grid-template-columns:minmax(0,1fr) 410px;gap:56px;align-items:center;padding-top:110px;padding-bottom:56px}
+  .hero-copy{min-height:0;padding:0;justify-content:center}
+  .hero-cta .btn{flex:0 0 auto}
+  .book{margin:0;padding:30px 28px 26px}
+  .roof{grid-template-columns:minmax(0,1fr) 290px;gap:28px;align-items:start}
+  .roof-list{flex-direction:column;overflow:visible;margin-inline:0;padding-inline:0}
+  .roof-list button{width:100%;justify-content:flex-start}
+  .res{grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+  .res-figs{grid-template-columns:1.35fr 1fr;gap:14px}
+  .res-figs figure:first-child{grid-column:1;grid-row:1/span 2}
+  .res-figs figure:first-child img{height:100%;aspect-ratio:auto;min-height:520px}
+  .rail figure{flex-basis:31%}
+  .loc{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+  .offers{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+  .film{grid-template-columns:1fr 380px;gap:64px;align-items:center}
+  .m3d{grid-template-columns:minmax(0,1fr) 340px;align-items:stretch}
+  .m3d-view{height:680px}
+  .m3d-card{display:flex;flex-direction:column;justify-content:center;padding:32px}
+  .bar{display:none}
+  footer{padding-bottom:44px}
+  .consent{bottom:20px;left:20px;right:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero-media img{animation:none;transform:none}
+  .hero-vid{display:none}
+  .roof-canvas,.pin,.bar{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#accueil" aria-label="Le Quai 57"><img src="https://www.lequai57-altarys.com/img/le-quai-57-clair.svg" alt="Le Quai 57" width="125" height="40"></a>
+    <div class="top-r">
+      <a class="top-tel" data-wa href="https://wa.me/33767910062">+33 7 67 91 00 62</a>
+      <div class="lang" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="hero-media"><img src="img/rooftop.webp" width="1672" height="941" alt="Le rooftop du Quai 57 à la tombée du jour : piscine avec îlot lounge, jacuzzi sous pergola, salle de sport et transats" data-i18n-attr="alt:heroAlt" fetchpriority="high"><video class="hero-vid" muted loop playsinline autoplay preload="metadata" poster="img/rooftop.webp" aria-hidden="true"><source src="video/rooftop-loop.mp4" type="video/mp4"></video></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="hero-meta" data-i18n="heroMeta">Marrakech · Livraison 1er trimestre 2029</p>
+      <h1 data-i18n="heroTitle">Un appartement à Marrakech, avec la piscine sur le toit</h1>
+      <p class="hero-sub" data-i18n="heroSub">57 appartements d’une à trois chambres, à 5 minutes de Guéliz. Sur le toit : piscine, jacuzzi et salle de sport.</p>
+      <ul class="perks">
+        <li data-i18n="pk1">Dès 5&nbsp;% d’apport</li>
+        <li data-i18n="pk2">Frais de notaire offerts</li>
+        <li data-i18n="pk3">3 plans de paiement</li>
+      </ul>
+      <p class="live" id="live" hidden><span class="dot"></span><span id="liveTxt"></span></p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#visite" data-cta="hero" data-i18n="ctaBook">Réserver ma visite</a>
+        <a class="btn btn-ghost" data-wa href="https://wa.me/33767910062"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span data-i18n="ctaWa">Écrire sur WhatsApp</span></a>
+      </div>
+    </div>
+
+    <aside class="book" id="visite" aria-labelledby="bookTitle">
+      <!-- étape 1 -->
+      <form id="f1" novalidate>
+        <h2 id="bookTitle" data-i18n="bookTitle">Réservez votre visite</h2>
+        <p class="book-sub" data-i18n="bookSub">Sur place à Marrakech ou en visio sur WhatsApp. Sans engagement.</p>
+        <div class="steps" aria-hidden="true"><i class="on"></i><i></i></div>
+        <div class="field" id="fdName">
+          <label for="name" data-i18n="lName">Prénom et nom</label>
+          <input class="input" id="name" name="name" autocomplete="name" required>
+          <p class="err" data-i18n="eName">Indiquez votre prénom et votre nom.</p>
+        </div>
+        <div class="field" id="fdTel">
+          <label for="tel" data-i18n="lTel">Téléphone, WhatsApp de préférence</label>
+          <div class="tel">
+            <select class="select" id="cc" name="cc" aria-label="Indicatif" data-i18n-attr="aria-label:lCc">
+              <option value="+33" data-c="FR">FR +33</option>
+              <option value="+32" data-c="BE">BE +32</option>
+              <option value="+212" data-c="MA">MA +212</option>
+              <option value="+31" data-c="NL">NL +31</option>
+              <option value="+44" data-c="GB">UK +44</option>
+              <option value="+34" data-c="ES">ES +34</option>
+              <option value="+39" data-c="IT">IT +39</option>
+              <option value="+49" data-c="DE">DE +49</option>
+              <option value="+41" data-c="CH">CH +41</option>
+              <option value="+1" data-c="US/CA">US/CA +1</option>
+              <option value="+971" data-c="AE">AE +971</option>
+              <option value="+" data-c="??" data-i18n="ccOther">Autre</option>
+            </select>
+            <input class="input" id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="6 12 34 56 78" required>
+          </div>
+          <p class="err" data-i18n="eTel">Ce numéro semble incomplet. Vérifiez l’indicatif et le numéro.</p>
+        </div>
+        <input class="hp" type="text" name="website" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-dark btn-block" type="submit" data-i18n="bNext">Continuer</button>
+        <p class="note"><span data-i18n="note">Vos coordonnées servent uniquement à vous recontacter au sujet du Quai 57.</span> <button type="button" data-open="privacy" data-i18n="privacyLink">Confidentialité</button></p>
+      </form>
+
+      <!-- étape 2 -->
+      <form id="f2" novalidate hidden>
+        <h2 id="f2Title" tabindex="-1" data-i18n="f2Title">Préparons votre visite</h2>
+        <p class="book-sub" data-i18n="f2Sub">Vos coordonnées sont enregistrées. Quatre réponses pour que le conseiller vous propose le bon appartement.</p>
+        <div class="steps" aria-hidden="true"><i class="on"></i><i class="on"></i></div>
+        <fieldset>
+          <span class="legend" data-i18n="qTypo">Type d’appartement</span>
+          <div class="chips">
+            <label><input type="radio" name="typo" value="1 chambre"><span data-i18n="t1">1 chambre</span></label>
+            <label><input type="radio" name="typo" value="2 chambres"><span data-i18n="t2">2 chambres</span></label>
+            <label><input type="radio" name="typo" value="3 chambres"><span data-i18n="t3">3 chambres</span></label>
+            <label><input type="radio" name="typo" value="Indécis"><span data-i18n="t0">Je ne sais pas encore</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <span class="legend" data-i18n="qProj">Votre projet</span>
+          <div class="chips">
+            <label><input type="radio" name="projet" value="Habiter"><span data-i18n="p1">Y habiter</span></label>
+            <label><input type="radio" name="projet" value="Investir"><span data-i18n="p2">Investir</span></label>
+            <label><input type="radio" name="projet" value="Résidence secondaire"><span data-i18n="p3">Résidence secondaire</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <span class="legend" data-i18n="qVisit">Type de visite</span>
+          <div class="chips">
+            <label><input type="radio" name="visite" value="Sur place"><span data-i18n="v1">Sur place à Marrakech</span></label>
+            <label><input type="radio" name="visite" value="Visio WhatsApp"><span data-i18n="v2">En visio sur WhatsApp</span></label>
+          </div>
+        </fieldset>
+        <div class="row2">
+          <div class="field"><label for="date" data-i18n="lDate">Date souhaitée</label><input class="input" id="date" name="date" type="date"></div>
+          <div class="field"><label for="moment" data-i18n="lMoment">Moment</label>
+            <select class="select" id="moment" name="moment">
+              <option value="" data-i18n="m0">Indifférent</option>
+              <option value="Matin" data-i18n="m1">Matin</option>
+              <option value="Après-midi" data-i18n="m2">Après-midi</option>
+              <option value="Soir" data-i18n="m3">Soir</option>
+            </select></div>
+        </div>
+        <div class="field"><label for="email" data-i18n="lEmail">E-mail, pour recevoir la brochure (facultatif)</label><input class="input" id="email" name="email" type="email" autocomplete="email" inputmode="email"></div>
+        <button class="btn btn-dark btn-block" type="submit" data-i18n="bConfirm">Confirmer ma demande de visite</button>
+        <button class="linkbtn skip" type="button" id="skip" data-i18n="bSkip">Passer cette étape</button>
+      </form>
+
+      <!-- confirmation -->
+      <div class="done" id="done" hidden>
+        <svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
+        <h2 id="doneTitle" tabindex="-1" data-i18n="doneTitle">Demande de visite enregistrée</h2>
+        <p data-i18n="doneTxt">Un conseiller vous écrit sur WhatsApp pour confirmer le créneau. Pour aller plus vite, envoyez-lui votre demande maintenant.</p>
+        <a class="btn wa btn-block" id="doneWa" data-wa="recap" href="https://wa.me/33767910062" data-i18n="doneWa">Continuer sur WhatsApp</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="facts" aria-label="La résidence en bref" data-i18n-attr="aria-label:factsAria">
+  <div class="wrap">
+    <dl>
+      <div><dt>57</dt><dd data-i18n="f1">appartements</dd></div>
+      <div><dt data-i18n="f2v">1 à 3</dt><dd data-i18n="f2">chambres, de 33 à 119 m²</dd></div>
+      <div><dt data-i18n="f3v">5 min</dt><dd data-i18n="f3">de Guéliz et de l’Hivernage</dd></div>
+      <div><dt>2029</dt><dd data-i18n="f4">livraison au 1er trimestre</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="avantages">
+  <div class="wrap offers">
+    <div>
+      <h2 data-i18n="offTitle">Devenez propriétaire avec 5&nbsp;% d’apport</h2>
+      <p class="lede" data-i18n="offLede">Les conditions de lancement du Quai 57, à confirmer avec le conseiller pour l’appartement choisi.</p>
+      <a class="btn btn-dark" href="#visite" data-cta="avantages" data-i18n="offBtn">Demander les conditions</a>
+    </div>
+    <ul class="off-list">
+      <li><b>5&nbsp;%</b><span data-i18n="o1">d’apport seulement</span></li>
+      <li><b data-i18n="o2v">Offerts</b><span data-i18n="o2">frais de notaire et électroménager</span></li>
+      <li><b>3</b><span data-i18n="o3">plans de paiement au choix</span></li>
+      <li><b data-i18n="o4v">Après les clés</b><span data-i18n="o4">continuez à payer après la remise des clés (post-handover)</span></li>
+      <li><b data-i18n="o5v">Sur mesure</b><span data-i18n="o5">plusieurs choix de cuisines et de carrelage</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec sec--stone" id="film">
+  <div class="wrap film">
+    <div>
+      <h2 data-i18n="filmTitle">Le Quai 57 en une minute</h2>
+      <p class="lede" data-i18n="filmLede">Le rooftop, la salle de sport, les intérieurs et la maquette, étage par étage.</p>
+    </div>
+    <video controls playsinline preload="none" poster="video/poster.jpg" width="720" height="1280" data-ev-play="film">
+      <source src="video/teaser.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<section class="sec sec--dark" id="rooftop">
+  <div class="wrap">
+    <h2 data-i18n="roofTitle">Le rooftop, comme si vous y étiez</h2>
+    <p class="lede" data-i18n="roofLede">Touchez un point pour vous en approcher : la piscine, le jacuzzi, la salle de sport.</p>
+    <div class="roof">
+      <div class="roof-frame" id="roofFrame">
+        <div class="roof-canvas" id="roofCanvas"><img src="img/rooftop.webp" alt="" width="1672" height="941" loading="lazy"></div>
+        <button class="roof-reset" id="roofReset" type="button" hidden data-i18n="roofReset">Vue d’ensemble</button>
+        <div class="roof-cap" id="roofCap" aria-live="polite"><b></b><span></span></div>
+      </div>
+      <ul class="roof-list" id="roofList"></ul>
+    </div>
+    <p class="fine" data-i18n="imgNote">Image d’ambiance, non contractuelle.</p>
+  </div>
+</section>
+
+<section class="sec" id="appartements">
+  <div class="wrap">
+    <h2 data-i18n="typoTitle">Les appartements</h2>
+    <p class="lede" data-i18n="typoLede">Du 1er au 5e étage, d’une à trois chambres. Une partie des appartements a une terrasse privative.</p>
+    <div class="typos">
+      <article class="typo" data-typo="1">
+        <h3 data-i18n="t1">1 chambre</h3>
+        <div>
+          <p class="typo-meta" data-i18n="typo1">De 33 à 56 m², 1 ou 2 salles de bain</p>
+          <p class="typo-live" hidden><span class="av"></span><span class="pr"></span></p>
+        </div>
+        <a class="btn btn-line" href="#visite" data-pick="1 chambre" data-i18n="pick1">Visiter un 1 chambre</a>
+      </article>
+      <article class="typo" data-typo="2">
+        <h3 data-i18n="t2">2 chambres</h3>
+        <div>
+          <p class="typo-meta" data-i18n="typo2">De 56 à 71 m², 1 ou 2 salles de bain</p>
+          <p class="typo-live" hidden><span class="av"></span><span class="pr"></span></p>
+        </div>
+        <a class="btn btn-line" href="#visite" data-pick="2 chambres" data-i18n="pick2">Visiter un 2 chambres</a>
+      </article>
+      <article class="typo" data-typo="3">
+        <h3 data-i18n="t3">3 chambres</h3>
+        <div>
+          <p class="typo-meta" data-i18n="typo3">De 102 à 119 m², 2 à 4 salles de bain</p>
+          <p class="typo-live" hidden><span class="av"></span><span class="pr"></span></p>
+        </div>
+        <a class="btn btn-line" href="#visite" data-pick="3 chambres" data-i18n="pick3">Visiter un 3 chambres</a>
+      </article>
+    </div>
+    <p class="after"><span data-i18n="typoAfter">Chaque appartement, son étage et sa disponibilité :</span> <a href="#maquette" data-ev="maquette" data-i18n="typoLink">ouvrir la maquette 3D</a></p>
+  </div>
+</section>
+
+<section class="sec sec--dark" id="maquette">
+  <div class="wrap">
+    <div class="m3d-head">
+      <h2 data-i18n="m3Title">Choisissez votre appartement en 3D</h2>
+      <p class="lede" data-i18n="m3Lede">Tournez l’immeuble, ouvrez un étage, touchez un appartement : sa surface, sa terrasse et sa disponibilité s’affichent en direct.</p>
+    </div>
+    <div class="m3d-find" id="m3dFind">
+      <div class="m3d-chips" role="group" aria-label="Chambres" data-i18n-attr="aria-label:fBeds">
+        <button type="button" data-fch="all" aria-pressed="true" data-i18n="fbAll">Tous</button><button type="button" data-fch="1" aria-pressed="false" data-i18n="fb1">1 chambre</button><button type="button" data-fch="2" aria-pressed="false" data-i18n="fb2">2 chambres</button><button type="button" data-fch="3" aria-pressed="false" data-i18n="fb3">3 chambres</button>
+      </div>
+      <label class="m3d-budget"><span data-i18n="fBudget">Budget max.</span>
+        <select id="m3dBudget"><option value="0" data-i18n="fAny">Tous les budgets</option><option value="1100000">1 100 000 DH</option><option value="1300000">1 300 000 DH</option><option value="1700000">1 700 000 DH</option><option value="2500000">2 500 000 DH</option></select>
+      </label>
+      <button type="button" class="m3d-toggle" id="m3dTer" aria-pressed="false" data-i18n="fTer">Avec terrasse</button>
+      <p class="m3d-match" id="m3dMatch" aria-live="polite"></p>
+    </div>
+    <div class="m3d">
+      <div class="m3d-view" id="m3dView">
+        <canvas id="m3dCanvas" tabindex="0" aria-label="Maquette 3D de la résidence : choisissez un étage, puis un appartement" data-i18n-attr="aria-label:m3Aria"></canvas>
+        <div class="m3d-load" id="m3dLoad"><span class="spin" aria-hidden="true"></span><p id="m3dLoadTxt" data-i18n="m3Loading">Chargement de la maquette 3D…</p><button class="btn btn-gold" type="button" id="m3dStart" hidden data-i18n="m3Start">Afficher la maquette 3D</button></div>
+        <div class="m3d-top">
+          <div class="seg" role="group" aria-label="Vue" data-i18n-attr="aria-label:m3View"><button type="button" data-m3mode="building" aria-pressed="true" data-i18n="m3Building">Immeuble</button><button type="button" data-m3mode="exploded" aria-pressed="false" data-i18n="m3Exploded">Étage par étage</button></div>
+          <div class="seg" role="group" aria-label="Côté" data-i18n-attr="aria-label:m3Side"><button type="button" data-m3view="front" aria-pressed="true" data-i18n="m3Front">Avant</button><button type="button" data-m3view="rear" aria-pressed="false" data-i18n="m3Rear">Arrière</button><button type="button" data-m3view="roof" aria-pressed="false">Rooftop</button></div>
+          <div class="seg" role="group" aria-label="Lumière" data-i18n-attr="aria-label:m3Light"><button type="button" data-m3light="day" aria-pressed="true" data-i18n="m3Day">Jour</button><button type="button" data-m3light="night" aria-pressed="false" data-i18n="m3Night">Nuit</button></div>
+        </div>
+        <div class="m3d-floors" role="group" aria-label="Étages" data-i18n-attr="aria-label:m3Floors">
+          <button type="button" data-m3floor="5" aria-pressed="false">5</button><button type="button" data-m3floor="4" aria-pressed="false">4</button><button type="button" data-m3floor="3" aria-pressed="false">3</button><button type="button" data-m3floor="2" aria-pressed="false">2</button><button type="button" data-m3floor="1" aria-pressed="false">1</button>
+        </div>
+        <div class="m3d-tools">
+          <button type="button" data-m3zoom="in" aria-label="Zoomer" data-i18n-attr="aria-label:m3ZoomIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+          <button type="button" data-m3zoom="out" aria-label="Dézoomer" data-i18n-attr="aria-label:m3ZoomOut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+          <button type="button" data-m3reset aria-label="Recentrer la vue" data-i18n-attr="aria-label:m3Reset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg></button>
+        </div>
+        <p class="m3d-legend" aria-hidden="true"><span><i class="dot st-disponible"></i><span data-i18n="stD">Disponible</span></span><span><i class="dot st-reserve"></i><span data-i18n="stR">Réservé</span></span><span><i class="dot st-vendu"></i><span data-i18n="stV">Vendu</span></span></p>
+        <p class="m3d-tip" id="m3dTip" hidden></p>
+      </div>
+      <aside class="m3d-card" id="m3dCard" aria-live="polite">
+        <div id="m3dIdle">
+          <h3 data-i18n="m3IdleTitle">Touchez un étage, puis un appartement</h3>
+          <p data-i18n="m3IdleTxt">Les couleurs suivent la disponibilité, mise à jour en direct par l’équipe commerciale.</p>
+          <ul class="m3d-counts" id="m3dCounts"></ul>
+          <p class="m3d-proof" id="m3dProof" hidden></p>
+          <p class="m3d-snap" id="m3dSnap" hidden></p>
+        </div>
+        <div id="m3dApt" hidden>
+          <p class="m3d-no" id="m3dNo"></p>
+          <h3 id="m3dTypo"></h3>
+          <p class="m3d-status" id="m3dStatus"></p>
+          <dl class="m3d-dl" id="m3dDl"></dl>
+          <p class="m3d-price" id="m3dPrice" hidden></p>
+          <p class="m3d-eur" id="m3dEur" hidden></p>
+          <p class="m3d-apport" id="m3dApport" hidden></p>
+          <div class="m3d-acts"><button type="button" class="m3d-act" id="m3dFav" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span data-i18n="favAdd">Favori</span></button><button type="button" class="m3d-act" id="m3dShare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12h.01M4 12a8 8 0 1 0 16 0 8 8 0 0 0-16 0zm8-5v10m-5-5h10"/></svg><span data-i18n="share">Partager</span></button></div>
+          <a class="btn btn-gold" href="#visite" id="m3dBook" data-i18n="m3Book">Visiter cet appartement</a>
+          <a class="btn btn-ghost" id="m3dWa" data-ev="whatsapp" target="_blank" rel="noopener" data-i18n="m3Ask">Poser une question sur WhatsApp</a>
+        </div>
+      </aside>
+    </div>
+    <div class="m3d-rail" id="m3dRail" hidden><ul id="m3dList"></ul><button type="button" class="m3d-more" id="m3dMore" hidden></button></div>
+    <p class="img-note" data-i18n="m3Note">Maquette indicative, non contractuelle. Surfaces en m², hors parties communes.</p>
+  </div>
+</section>
+
+<section class="sec sec--stone" id="residence">
+  <div class="wrap res">
+    <div>
+      <h2 data-i18n="resTitle">Cinq étages, deux façades</h2>
+      <p class="lede" data-i18n="resP1">Côté rue, des tons chauds, des lames effet bois et des balcons arrondis végétalisés.</p>
+      <p data-i18n="resP2">À l’arrière, la pierre claire s’ouvre sur des terrasses en gradins. Au sommet, le rooftop réunit piscine, jacuzzi, salle de sport et salons sous pergola.</p>
+    </div>
+    <div class="res-figs">
+      <figure><img src="https://www.lequai57-altarys.com/img/facade-entree.webp" width="900" height="1157" loading="lazy" alt="La façade sur rue au droit de l’entrée" data-i18n-attr="alt:altF1"><figcaption data-i18n="capF1">Façade sur rue, à l’entrée</figcaption></figure>
+      <figure><img src="https://www.lequai57-altarys.com/img/facade.webp" width="680" height="379" loading="lazy" alt="Façade principale vue depuis la rue" data-i18n-attr="alt:altF2"><figcaption data-i18n="capF2">Vue depuis la rue</figcaption></figure>
+      <figure><img src="https://www.lequai57-altarys.com/img/facade-arriere.webp" width="540" height="482" loading="lazy" alt="Façade arrière en pierre claire, terrasses en gradins végétalisées" data-i18n-attr="alt:altF3"><figcaption data-i18n="capF3">Façade arrière</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="interieurs">
+  <div class="wrap">
+    <h2 data-i18n="galTitle">Les intérieurs</h2>
+    <p class="lede" data-i18n="galLede">Deux ambiances, claire ou olive. Touchez une image pour l’agrandir.</p>
+    <div class="rail" id="rail"></div>
+    <p class="fine" data-i18n="imgsNote">Images d’ambiance, non contractuelles.</p>
+  </div>
+</section>
+
+<section class="sec sec--dark" id="localisation">
+  <div class="wrap loc">
+    <div>
+      <h2 data-i18n="locTitle">À 3 minutes de la gare</h2>
+      <ul class="times">
+        <li><span data-i18n="l1">Gare de Marrakech</span><b>3 min</b></li>
+        <li><span>Guéliz</span><b>5 min</b></li>
+        <li><span>Hivernage</span><b>5 min</b></li>
+        <li><span>Victor Hugo</span><b>5 min</b></li>
+        <li><span data-i18n="l5">Médina</span><b>10 min</b></li>
+      </ul>
+      <p class="fine" data-i18n="locNote">Temps de trajet indicatifs, en voiture.</p>
+      <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=31.626983,-8.027338" target="_blank" rel="noopener" data-ev="itineraire" data-i18n="locBtn">Itinéraire jusqu’à la résidence</a>
+    </div>
+    <div class="map"><iframe title="Carte : Le Quai 57 à Marrakech" data-i18n-attr="title:mapTitle" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src="https://www.google.com/maps?q=31.626983,-8.027338&z=14&output=embed"></iframe></div>
+  </div>
+</section>
+
+<section class="sec" id="plus">
+  <div class="wrap duo">
+    <div class="card">
+      <h3 data-i18n="abTitle">Vous vivez en France, en Belgique ou ailleurs ?</h3>
+      <p data-i18n="abTxt">Pas besoin de prendre l’avion pour une première visite. Un conseiller vous présente le projet, les plans et les appartements disponibles en visio sur WhatsApp.</p>
+      <a class="btn btn-dark" href="#visite" data-visit="Visio WhatsApp" data-cta="visio" data-i18n="abBtn">Demander une visite en visio</a>
+    </div>
+    <div class="card bro">
+      <img src="https://www.lequai57-altarys.com/brochure/p01.webp" width="1600" height="900" loading="lazy" alt="Couverture de la brochure Le Quai 57" data-i18n-attr="alt:altBro">
+      <div>
+        <h3 data-i18n="broTitle">La brochure, 25 pages</h3>
+        <p data-i18n="broTxt">Plans des étages, surface de chaque appartement, intérieurs et localisation.</p>
+        <a class="btn btn-line" href="https://www.lequai57-altarys.com/brochure/Brochure-Le-Quai-57.pdf" target="_blank" rel="noopener" data-ev="brochure" data-i18n="broBtn">Télécharger la brochure</a>
+        <p class="fine" data-i18n="broNote">PDF, 25 pages, 28 Mo</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--stone" id="questions">
+  <div class="wrap">
+    <h2 data-i18n="faqTitle">Questions fréquentes</h2>
+    <div class="faq">
+      <details><summary data-i18n="q1">Quand la résidence sera-t-elle livrée ?</summary><p data-i18n="a1">La livraison est prévue au 1er trimestre 2029.</p></details>
+      <details><summary data-i18n="q2">Quels appartements sont proposés ?</summary><p data-i18n="a2">57 appartements d’une à trois chambres, du 1er au 5e étage, de 33 à 119 m². Une partie d’entre eux a une terrasse privative.</p></details>
+      <details><summary data-i18n="q3">Comment connaître les prix et les disponibilités ?</summary><p data-i18n="a3">Les disponibilités sont tenues à jour sur la maquette 3D du site. Le conseiller vous confirme le prix et les modalités pendant la visite ou sur WhatsApp.</p></details>
+      <details><summary data-i18n="q6">Comment se passe le paiement ?</summary><p data-i18n="a6">Un apport de 5&nbsp;%, puis l’un des trois plans de paiement proposés. Une partie peut être réglée après la remise des clés. Le conseiller vous détaille chaque plan pour l’appartement choisi.</p></details>
+      <details><summary data-i18n="q4">Peut-on visiter depuis l’étranger ?</summary><p data-i18n="a4">Oui. Choisissez « En visio sur WhatsApp » dans le formulaire : un conseiller vous présente le projet en vidéo, à la date qui vous convient.</p></details>
+      <details><summary data-i18n="q5">Où se trouve Le Quai 57 ?</summary><p data-i18n="a5">À Marrakech, à 3 minutes de la gare et à 5 minutes de Guéliz et de l’Hivernage en voiture.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--dark close">
+  <div class="wrap">
+    <h2 data-i18n="endTitle">Venez voir Le&nbsp;Quai&nbsp;57</h2>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#visite" data-cta="fin" data-i18n="ctaBook">Réserver ma visite</a>
+      <a class="btn btn-ghost" data-wa href="https://wa.me/33767910062" data-i18n="ctaWa">Écrire sur WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-logos">
+      <img src="https://www.lequai57-altarys.com/img/le-quai-57-clair.svg" alt="Le Quai 57" width="106" height="34" loading="lazy">
+      <img src="https://www.lequai57-altarys.com/img/altarys-or.webp" alt="Altarys Group" width="77" height="46" loading="lazy">
+    </div>
+    <p data-i18n="foot1">Le Quai 57, une résidence Altarys Group à Marrakech.</p>
+    <p data-i18n="foot2">Images d’ambiance, non contractuelles. Temps de trajet indicatifs. Disponibilités susceptibles d’évoluer.</p>
+    <p><button class="linkbtn" type="button" data-open="privacy" data-i18n="privacyLink">Confidentialité</button></p>
+  </div>
+</footer>
+
+<div class="bar" id="bar">
+  <a class="btn btn-dark" href="#visite" data-cta="barre" data-i18n="ctaBook">Réserver ma visite</a>
+  <a class="btn wa" data-wa href="https://wa.me/33767910062" aria-label="Écrire sur WhatsApp" data-i18n-attr="aria-label:ctaWa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+</div>
+
+<div class="consent" id="consent" hidden>
+  <p data-i18n="consentTxt">Nous utilisons un outil de mesure publicitaire (Meta) pour savoir quelles annonces amènent des visites. Vous pouvez refuser.</p>
+  <div><button class="btn btn-gold" type="button" id="cYes" data-i18n="cYes">Accepter</button><button class="btn btn-ghost" type="button" id="cNo" data-i18n="cNo">Refuser</button></div>
+</div>
+
+<dialog class="lb" id="lb"><img id="lbImg" alt=""><p id="lbCap"></p><form method="dialog"><button aria-label="Fermer">×</button></form></dialog>
+
+<button type="button" class="fav-pill" id="favPill" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span id="favPillTxt"></span></button>
+
+<dialog class="modal cmp" id="cmpDlg" aria-labelledby="cmpTitle">
+  <h3 id="cmpTitle" data-i18n="cmpTitle">Mes appartements favoris</h3>
+  <div class="cmp-wrap"><table class="cmp-t" id="cmpTable"></table></div>
+  <p class="cmp-note" data-i18n="cmpNote">Prix et disponibilités mis à jour par l’équipe commerciale. Maquette et surfaces indicatives.</p>
+  <div class="cmp-acts"><button type="button" class="btn btn-gold" id="cmpBook" data-i18n="cmpBook">Visiter ces appartements</button><form method="dialog"><button class="btn btn-line" data-i18n="prClose">Fermer</button></form></div>
+</dialog>
+
+<dialog class="modal bro" id="broDlg" aria-labelledby="broDlgTitle">
+  <form id="broForm" novalidate>
+    <h3 id="broDlgTitle" data-i18n="broDlgTitle">Recevez la brochure</h3>
+    <p data-i18n="broDlgTxt">25 pages : plans, surfaces de chaque appartement, intérieurs et emplacement. Laissez votre numéro : un conseiller pourra répondre à vos questions.</p>
+    <div class="field" id="bfName"><label for="bName" data-i18n="lName">Prénom et nom</label><input class="input" id="bName" autocomplete="name"><p class="err" data-i18n="eName">Indiquez votre prénom et votre nom.</p></div>
+    <div class="field" id="bfTel"><label for="bTel" data-i18n="lTel">Téléphone, WhatsApp de préférence</label><div class="tel"><select class="select" id="bCc" aria-label="Indicatif" data-i18n-attr="aria-label:lCc"></select><input class="input" id="bTel" type="tel" autocomplete="tel-national" inputmode="tel"></div><p class="err" data-i18n="eTel">Ce numéro semble incomplet. Vérifiez l’indicatif et le numéro.</p></div>
+    <button class="btn btn-gold" type="submit" data-i18n="broGet">Ouvrir la brochure</button>
+    <p class="bro-priv" data-i18n="broPriv">Votre numéro sert uniquement à vous recontacter au sujet du Quai 57.</p>
+  </form>
+  <div id="broDone" hidden><h3 data-i18n="broDoneT">La brochure s’ouvre</h3><p data-i18n="broDoneP">Si elle ne s’ouvre pas, utilisez ce lien :</p><p><a class="btn btn-gold" id="broLink" target="_blank" rel="noopener" data-i18n="broBtn">Télécharger la brochure</a></p></div>
+  <form method="dialog" class="x"><button aria-label="Fermer" data-i18n-attr="aria-label:prClose">×</button></form>
+</dialog>
+
+<dialog class="modal" id="privacy">
+  <h3 data-i18n="prTitle">Confidentialité</h3>
+  <p data-i18n="pr1">Les informations saisies dans le formulaire (nom, téléphone, e-mail, projet) sont utilisées par Altarys Group uniquement pour vous recontacter au sujet de la résidence Le Quai 57. Elles ne sont ni vendues ni cédées.</p>
+  <p data-i18n="pr2">Pour les consulter ou les faire supprimer, écrivez-nous sur WhatsApp au +33 7 67 91 00 62.</p>
+  <p data-i18n="pr3">Ce site mesure sa fréquentation de façon anonyme. L’outil de mesure publicitaire n’est activé qu’avec votre accord.</p>
+  <form method="dialog"><button class="btn btn-dark" data-i18n="prClose">Fermer</button></form>
+</dialog>
+
+<script src="js/visite.js"></script>
+</body>
+</html>

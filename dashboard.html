@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Le Quai 57 · Tableau de bord</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F6F0E6;--card:#FFFDF9;--line:#E2D5C1;--grid:#EFE6D8;--ink:#251E1B;--body:#53453C;--muted:#75655A;--marble:#2B2420;--wood:#7A4A2C;--gold:#C3A571;--ok:#1E7A44;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Montserrat','Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--body);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:var(--serif);font-weight:500;color:var(--ink);margin:0;line-height:1.1}
+h1{font-size:2rem} h2{font-size:1.45rem}
+header{padding:22px 0 14px}
+header .wrap{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card)}
+.seg button{border:0;background:none;font:500 .85rem var(--sans);color:var(--body);padding:8px 14px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--marble);color:#F2E8DA}
+.btn{border:1px solid var(--marble);background:var(--marble);color:#F2E8DA;font:600 .88rem var(--sans);min-height:42px;padding:0 18px;border-radius:999px;cursor:pointer}
+.btn.line{background:transparent;color:var(--ink)}
+.maj{font-size:.8rem;color:var(--muted)}
+.banner{margin:0 0 14px;padding:10px 14px;border-radius:10px;background:#FBEFD9;border:1px solid #E9CF9B;color:#6B4A12;font-size:.86rem;font-weight:500}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kpi,.panel{background:var(--card);border:1px solid var(--line);border-radius:16px}
+.kpi{padding:16px 18px}
+.kpi b{display:block;font-family:var(--serif);font-weight:600;font-size:2.5rem;line-height:1;color:var(--ink);font-variant-numeric:lining-nums}
+.kpi span{display:block;margin-top:6px;font-size:.84rem;color:var(--muted)}
+.grid{display:grid;gap:12px;margin-top:12px}
+.panel{padding:18px}
+.panel h2{margin-bottom:4px}
+.sub{font-size:.8rem;color:var(--muted);margin:0 0 10px}
+.chart{position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart .bar{fill:var(--wood)}
+.chart .bar.dim{opacity:.35}
+.chart .hit{fill:transparent;cursor:default}
+.chart text{font:11px var(--sans);fill:var(--muted)}
+.tip{position:absolute;pointer-events:none;background:var(--marble);color:#F2E8DA;font-size:.78rem;padding:6px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-100%);margin-top:-8px;opacity:0;transition:opacity .12s}
+table{width:100%;border-collapse:collapse;font-size:.86rem}
+th{text-align:left;font-weight:600;color:var(--muted);font-size:.76rem;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:9px 10px 9px 0;border-bottom:1px solid var(--grid);vertical-align:top;color:var(--ink)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+td .mag{display:block;height:4px;border-radius:2px;background:var(--wood);margin-top:5px;min-width:2px}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.76rem;font-weight:600;background:var(--grid);color:var(--body);white-space:nowrap}
+.pill.req{background:#E4F2E9;color:var(--ok)}
+a.wa{color:var(--ok);font-weight:600;text-decoration:none;white-space:nowrap}
+.empty{padding:26px 0;text-align:center;color:var(--muted)}
+.login{max-width:440px;margin:8vh auto;padding:26px}
+.login p{margin:8px 0 16px}
+.login input{width:100%;height:48px;border:1px solid var(--line);border-radius:12px;padding:0 14px;font:500 1rem var(--sans);margin-bottom:12px;background:#fff}
+.login .err{color:#B3332B;font-weight:500;font-size:.86rem;min-height:1.3em}
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--wood);text-decoration:underline;cursor:pointer}
+footer{padding:22px 0 40px;font-size:.8rem;color:var(--muted)}
+[hidden]{display:none!important}
+@media(min-width:760px){.kpis{grid-template-columns:repeat(4,1fr)}.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:1.3fr 1fr 1fr}}
+</style>
+</head>
+<body>
+
+<section class="wrap" id="login" hidden>
+  <div class="panel login">
+    <h1>Le Quai 57 · Tableau de bord</h1>
+    <p>Entrez le code du tableau de bord (la valeur de <code>TOKEN</code> dans le script du Google Sheet).</p>
+    <form id="loginForm">
+      <input id="code" type="password" autocomplete="current-password" aria-label="Code du tableau de bord" placeholder="Code">
+      <button class="btn" type="submit">Ouvrir le tableau de bord</button>
+      <p class="err" id="loginErr" role="alert"></p>
+    </form>
+    <p class="maj"><button class="linkbtn" type="button" id="demoBtn">Voir un exemple avec des données fictives</button></p>
+  </div>
+</section>
+
+<div id="app" hidden>
+<header>
+  <div class="wrap">
+    <h1>Le Quai 57 · Tableau de bord</h1>
+    <div class="ctl">
+      <div class="seg" role="group" aria-label="Période">
+        <button type="button" data-days="7" aria-pressed="false">7 jours</button>
+        <button type="button" data-days="30" aria-pressed="true">30 jours</button>
+        <button type="button" data-days="90" aria-pressed="false">90 jours</button>
+      </div>
+      <button class="btn line" type="button" id="refresh">Actualiser</button>
+      <span class="maj" id="maj"></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="banner" id="demoBanner" hidden>Exemple : ces chiffres sont fictifs. Ils montrent seulement à quoi ressemble le tableau de bord.</p>
+  <section class="kpis" aria-label="Chiffres de la période">
+    <div class="kpi"><b id="kV">–</b><span>visiteurs du site</span></div>
+    <div class="kpi"><b id="kL">–</b><span>leads (formulaire rempli)</span></div>
+    <div class="kpi"><b id="kD">–</b><span>demandes de visite</span></div>
+    <div class="kpi"><b id="kC">–</b><span>visiteurs devenus leads</span></div>
+  </section>
+
+  <section class="grid two">
+    <div class="panel"><h2>Visiteurs par jour</h2><p class="sub">Personnes différentes ayant ouvert le site</p><div class="chart" id="cV"></div></div>
+    <div class="panel"><h2>Leads par jour</h2><p class="sub">Formulaires remplis, demandes de visite comprises</p><div class="chart" id="cL"></div></div>
+  </section>
+
+  <section class="grid three">
+    <div class="panel"><h2>Sources</h2><p class="sub">D’où viennent les visiteurs et les leads</p><div class="scroll" id="tS"></div></div>
+    <div class="panel"><h2>Pays</h2><p class="sub">Leads : indicatif du téléphone. Visiteurs : estimation.</p><div class="scroll" id="tP"></div></div>
+    <div class="panel"><h2>Types demandés</h2><p class="sub">Appartement choisi dans le formulaire</p><div id="tT"></div>
+      <h2 style="margin-top:18px">Actions sur le site</h2><p class="sub">Clics suivis</p><div id="tA"></div></div>
+  </section>
+
+  <section class="grid">
+    <div class="panel"><h2>Derniers leads</h2><p class="sub">Le statut se modifie dans l’onglet « Leads » du Google Sheet.</p><div class="scroll" id="tL"></div></div>
+  </section>
+</main>
+<footer><div class="wrap">Les chiffres viennent du Google Sheet du site. <button class="linkbtn" type="button" id="logout">Changer de code</button></div></footer>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
